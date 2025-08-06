@@ -23,7 +23,7 @@ public class CustomS3Client {
 
     public Optional<Path> download(String bucketName) {
         Assert.notNull(bucketName, "bucketName is required");
-        return s3Template.listObjects(bucketName, "2025")
+        return s3Template.listObjects(bucketName, "2024")
                 .stream()
                 .findFirst()
                 .map(s3Resource -> transferFile(bucketName, s3Resource));
